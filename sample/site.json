@@ -1,0 +1,26 @@
+{
+  "company": "Example Valve Co., Ltd.",
+  "base_url": "https://www.example.com",
+  "default_lang": "en",
+  "langs": ["en", "es"],
+  "email": "sales@example.com",
+  "phone": "+86-000-0000-0000",
+  "address": "No. 1 Example Road, Example City, China",
+  "founded": "2008",
+  "logo": "assets/logo.svg",
+  "rfq_endpoint": "",
+  "i18n": {
+    "en": {"home": "Home", "products": "Products", "cases": "Case Studies", "faq": "FAQ", "contact": "Request a Quote",
+           "tagline": "Industrial valves for water, oil & gas and power plants",
+           "intro": "We design and manufacture gate, ball and butterfly valves to API and EN standards, with in-house pressure testing and full material traceability.",
+           "specs": "Specifications", "rfq_btn": "Get a quote for this product", "view": "View details", "all": "All products",
+           "name": "Name", "email": "Email", "company_f": "Company", "country": "Country", "product": "Product / model", "qty": "Quantity", "msg": "Message", "send": "Send inquiry",
+           "applications": "Applications", "related": "Related products", "result": "Result"},
+    "es": {"home": "Inicio", "products": "Productos", "cases": "Casos", "faq": "Preguntas frecuentes", "contact": "Solicitar cotización",
+           "tagline": "Válvulas industriales para agua, petróleo, gas y centrales eléctricas",
+           "intro": "Diseñamos y fabricamos válvulas de compuerta, bola y mariposa según normas API y EN, con pruebas de presión propias y trazabilidad completa del material.",
+           "specs": "Especificaciones", "rfq_btn": "Cotizar este producto", "view": "Ver detalles", "all": "Todos los productos",
+           "name": "Nombre", "email": "Correo", "company_f": "Empresa", "country": "País", "product": "Producto / modelo", "qty": "Cantidad", "msg": "Mensaje", "send": "Enviar consulta",
+           "applications": "Aplicaciones", "related": "Productos relacionados", "result": "Resultado"}
+  }
+}
